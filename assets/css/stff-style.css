@@ -1,0 +1,250 @@
+:root {
+    --stff-main: #2c3e50;
+}
+
+.stff-wrapper {
+    margin: 20px 0;
+}
+
+.stff-filters-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.stff-input,
+.stff-select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 100%;
+    font-size: 14px;
+}
+
+.stff-search-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Chips Agrupados */
+.stff-chips-area {
+    margin-bottom: 30px;
+}
+
+.stff-subgroup {
+    margin-bottom: 15px;
+}
+
+.stff-subgroup-title {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.stff-subgroup-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Related chips (single row without title) */
+.stff-subgroup.stff-related-chips {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.stff-subgroup.stff-related-chips .stff-subgroup-title {
+    display: none;
+    /* Hidden by default, controlled by JS */
+}
+
+/* Unrelated chips (grouped with labels) */
+.stff-subgroup.stff-unrelated-chips {
+    display: block;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.stff-subgroup.stff-unrelated-chips:last-child {
+    border-bottom: none;
+}
+
+.stff-chip {
+    padding: 6px 15px;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.stff-chip.active {
+    background: var(--stff-main);
+    color: #fff;
+    border-color: var(--stff-main);
+}
+
+/* Grid */
+.stff-grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1024px) {
+    .stff-grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .stff-grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.stff-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stff-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.stff-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+}
+
+.stff-card-link:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+.stff-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.stff-content {
+    padding: 15px;
+}
+
+.stff-content h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.stff-message {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    background: #f9f9f9;
+    border-radius: 10px;
+}
+
+.stff-btn-more {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    background: var(--stff-main);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* Admin Styles */
+.stff-shortcode-copy-wrap {
+    background: #fdfdfd;
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.stff-shortcode-copy-wrap .label {
+    font-weight: bold;
+}
+
+#stff-shortcode-text {
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+#stff-copy-status {
+    color: #46b450;
+    font-weight: bold;
+}
+
+.stff-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.stff-admin-grid-small {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.stff-admin-child-group {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.stff-group-header {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.stff-ml-10 {
+    margin-left: 10px;
+}
+
+.stff-mt-10 {
+    margin-top: 10px;
+}
+
+/* Tag Chips */
+.stff-tag-chip {
+    background: #e8f0fe;
+    border-color: #c2d7ff;
+    color: #1a73e8;
+}
+
+.stff-tag-chip.active {
+    background: #1a73e8;
+    color: #fff;
+    border-color: #1a73e8;
+}
+
+/* Support Container */
+.stff-admin-support-container {
+    max-width: 600px;
+}
